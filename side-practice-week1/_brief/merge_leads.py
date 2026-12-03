@@ -25,7 +25,9 @@ for f in files:
             r = {c: (r.get(c) or "").strip() for c in COLS}
             if not r["brand"]:
                 continue
-            blob = " ".join([r["brand"], r["website"], r["est_category"], r["notes"]])
+            blob = " ".join([r["brand"], r["website"], r["est_category"]])
+            if BANNED.search(r["notes"]) and not BANNED.search(blob):
+                print("  REVIEW (note mentions excluded term):", r["brand"], "|", r["est_category"])
             if BANNED.search(blob):
                 dropped.append((r["brand"], "excluded category")); continue
             k = key(r)
