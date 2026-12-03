@@ -20,3 +20,4 @@ One line each: what was decided and why.
 - **First-line formula examples** in `cold-email.md` use clearly marked fictional brands, so they can't be mistaken for real research.
 - **Firecrawl credits ran out** mid-research (daily allowance). Didn't buy more (no purchases rule); agents fell back to WebSearch. This is the main reason the cold list is short of 500. Credits reset daily, so a VA (or a future session) can finish using `02-leads/how-to-finish.md`.
 - **Cross-file rows:** parallel agents shared a scratch folder, so some rows landed in another category's part file. Harmless: each row keeps its own `est_category`, and the merge dedupes by domain.
+- **Ancient + Brave** (a Loom example brand) is reportedly ~£53.7m revenue in 2025, far above the lane. Its Loom script is kept as a worked example of the method; swap it for a fit-4/5 supplement brand before recording.
