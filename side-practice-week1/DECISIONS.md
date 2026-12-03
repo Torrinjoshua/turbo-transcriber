@@ -13,3 +13,8 @@ One line each: what was decided and why.
 - **Nozono / Michael Pepper:** excluded from the cold lists (existing relationships). Case studies mark both as "check permission before naming".
 - **Excluded categories:** water filtration, filter jugs/taps, water bottles and smart bottles, shower filters/heads, at-home water testing. Checked by keyword QA at the end.
 - **Subagent tooling:** the first two subagent launches errored; the retry worked. No work was lost.
+- **Outreach benchmark rates:** the reply/close-rate targets in `03-outreach/kpi-tracker-README.md` are rough general guides, not sourced figures or promises.
+- **Cold-email start:** cold email realistically starts around week 5 because of the 30-day domain warm-up; DMs, partners and warm network carry weeks 1–4.
+- **Sprint Lite billing:** £1,000 upfront + £500 on delivery; the guarantee applies to the £2,000 Sprint and retainer, not Lite (it has too few concepts to test fairly).
+- **VAT:** the proposal template has a VAT-status placeholder; Middleground's VAT registration status wasn't known.
+- **First-line formula examples** in `cold-email.md` use clearly marked fictional brands, so they can't be mistaken for real research.
