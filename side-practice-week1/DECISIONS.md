@@ -18,3 +18,5 @@ One line each: what was decided and why.
 - **Sprint Lite billing:** £1,000 upfront + £500 on delivery; the guarantee applies to the £2,000 Sprint and retainer, not Lite (it has too few concepts to test fairly).
 - **VAT:** the proposal template has a VAT-status placeholder; Middleground's VAT registration status wasn't known.
 - **First-line formula examples** in `cold-email.md` use clearly marked fictional brands, so they can't be mistaken for real research.
+- **Firecrawl credits ran out** mid-research (daily allowance). Didn't buy more (no purchases rule); agents fell back to WebSearch. This is the main reason the cold list is short of 500. Credits reset daily, so a VA (or a future session) can finish using `02-leads/how-to-finish.md`.
+- **Cross-file rows:** parallel agents shared a scratch folder, so some rows landed in another category's part file. Harmless: each row keeps its own `est_category`, and the merge dedupes by domain.
